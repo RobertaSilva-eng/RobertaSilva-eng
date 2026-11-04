@@ -28,3 +28,23 @@ Estou constantemente atualizando meus conhecimentos e buscando novos desafios na
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RobertaSilva-eng/RobertaSilva-eng/output/github-contribution-grid-snake-dark.svg">
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/RobertaSilva-eng/RobertaSilva-eng/output/github-contribution-grid-snake.svg">
 </picture>
+
+
+<div align="center">
+  <h3>🛠️ Tecnologias e Ferramentas</h3>
+  
+  <!-- Linguagens e Ferramentas Gerais -->
+  <p align="center">
+    <img src="https://shields.io" alt="Python" />
+    <img src="https://shields.io" alt="Git" />
+    <img src="https://shields.io" alt="GitHub" />
+    <img src="https://shields.io" alt="VS Code" />
+  </p>
+ 
+  <!-- Bancos de Dados -->
+  <p align="center">
+    <img src="https://shields.io" alt="SQL" />
+    <img src="https://shields.io" alt="MySQL" />
+    <img src="https://shields.io" alt="PostgreSQL" />
+  </p>
+</div>
