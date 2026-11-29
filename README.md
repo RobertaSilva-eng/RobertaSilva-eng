@@ -17,7 +17,7 @@ Estou constantemente atualizando meus conhecimentos e buscando novos desafios na
 
 <h3 align="left">Connect with me!</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:robertinhasilvaribeiro02@gmail.com)
+[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:robertasrtech@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/roberta-silva-ribeiro-7269b1274/)
 [![Instagram](https://img.shields.io/badge/-Instagram-000?style=for-the-badge&logo=instagram&logoColor=FF00F6&color:FFF)](https://www.instagram.com/roh_srz/)
 
@@ -45,6 +45,5 @@ Estou constantemente atualizando meus conhecimentos e buscando novos desafios na
   <p align="center">
     <img src="https://shields.io" alt="SQL" />
     <img src="https://shields.io" alt="MySQL" />
-    <img src="https://shields.io" alt="PostgreSQL" />
   </p>
 </div>
